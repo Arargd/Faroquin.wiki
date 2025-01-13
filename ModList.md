@@ -46,4 +46,4 @@ You are not required to have every item like `core` or `specialDownload` listed.
 # How do I add to it?
 You can modify this file by making a PR to the modlist on this repo or alternatively disabling automatic updates for it and changing the local file. \
 By default the application creates and stores this file in electron's `app.getPath('userData')` \
-For example on Windows `C:\Users%UserProfile%\AppData\Roaming\faroquin\modlist.json` (filepath may change depending on install location) 
+For example on Windows `C:\Users\%UserProfile%\AppData\Roaming\faroquin\modlist.json` (filepath may change depending on install location) 
