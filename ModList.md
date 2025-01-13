@@ -1,7 +1,7 @@
 
 # What is the Mod List (or Index)? 
 In Faroquin there is a file stored locally that includes the list of all mods the loader uses.
-This file pulls from this repo's modlist.json automatically unless disabled in the settings.
+This file pulls from this repo's [modlist.json](https://github.com/Arargd/Faroquin/blob/main/modslist.json) automatically unless disabled in the settings.
 
 # What values are in it, and what do they mean?
 An example with notes
@@ -40,6 +40,8 @@ Example id Cardsauce (MOD_ID)
 Required items are `Name` and `Description`, but it is preferred to have a `GitHub` and it would be helpful to add a generated `sha` and `etag` as this limits the requests over the github API the program uses. These periodically need to be updated as mods are updated to limit the amount of mods looking for updates over the API. 
 
 By default you get 60 requests an hour so more than 60 mods requesting without the sha or etag will prevent further requests.
+
+You are not required to have every item like `core` or `specialDownload` listed. Many things that are generated from the program are not necessary for the main modlist. 
    
 # How do I add to it?
 You can modify this file by making a PR to the modlist on this repo or alternatively disabling automatic updates for it and changing the local file. \
